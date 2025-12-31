@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "73899485284",
+    "project_id": "smartsalon-66239",
+    "storage_bucket": "smartsalon-66239.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73899485284:android:54fb9f67f4999c603e5771",
+        "android_client_info": {
+          "package_name": "com.example.smart_saloon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu0ccbb6MnbHcvHX56AyXFqc2WXNT7fVU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
